@@ -1,0 +1,24 @@
+# AudiControl
+
+> AudiControl is an unofficial, open-source Android app (Kotlin, Jetpack Compose) for controlling and monitoring Audi vehicles. It signs in to the myAudi / Audi connect API with OAuth 2.0 to show vehicle status (lock state, fuel, range, odometer, doors) and send remote commands (lock, unlock, honk & flash, send destination), reads live data from a Bluetooth OBD-II adapter over the CAN bus, and can scan and decode a VIN with the camera. It is not affiliated with Audi AG or Volkswagen Group.
+
+- Platform: Android (minSdk 26, targetSdk 34), package com.audicontrol
+- Stack: Kotlin 2.0, Jetpack Compose, Material 3, Retrofit, OkHttp, AppAuth, CameraX, ML Kit, Gradle Kotlin DSL
+- Remote features need an Audi connect PLUS subscription
+- License: MIT
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/README.md): features, build and test commands
+- [MainActivity](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/MainActivity.kt): app entry point and navigation
+- [myAudi API service](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/data/AudiApiService.kt): REST endpoints for vehicles, status and actions
+- [Vehicle backend interface](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/data/VehicleBackend.kt) and [myAudi backend](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/data/MyAudiBackend.kt)
+- [Auth manager](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/auth/AuthManager.kt): OAuth 2.0 sign-in
+- [Audi CAN protocol](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/obd/AudiCanProtocol.kt) and [Bluetooth OBD connection](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/obd/BluetoothOBDConnection.kt)
+
+## Optional
+
+- [Dashboard screen](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/ui/dashboard/DashboardScreen.kt)
+- [VIN scanner](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/src/main/java/com/audicontrol/ui/vinlookup/VinScannerScreen.kt)
+- [App build file](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/app/build.gradle.kts)
+- [Version catalog](https://github.com/SimonSaysGiveMeSmile/audicontrol/blob/main/gradle/libs.versions.toml)
